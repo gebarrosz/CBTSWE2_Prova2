@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CBTSWE2_Prova2.Web</RootNamespace>
+    <AssemblyName>CBTSWE2_Prova2.Web</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CBTSWE2_Prova2.Domain\CBTSWE2_Prova2.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
