@@ -1,0 +1,12 @@
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\bin\Debug\net10.0\CBTSWE2_Prova2.Domain.deps.json
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\bin\Debug\net10.0\CBTSWE2_Prova2.Domain.dll
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\bin\Debug\net10.0\CBTSWE2_Prova2.Domain.pdb
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\CBTSWE2_Prova2.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\CBTSWE2_Prova2.Domain.AssemblyInfoInputs.cache
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\CBTSWE2_Prova2.Domain.AssemblyInfo.cs
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\CBTSWE2_Prova2.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\CBTSWE2_Prova2.Domain.dll
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\refint\CBTSWE2_Prova2.Domain.dll
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\CBTSWE2_Prova2.Domain.pdb
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\ref\CBTSWE2_Prova2.Domain.dll
+C:\Users\ashborn\source\repos\CBTSWE2_Prova2\CBTSWE2_Prova2.Domain\obj\Debug\net10.0\CBTSWE2_.98F5CB28.Up2Date

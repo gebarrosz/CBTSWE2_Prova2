@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CBTSWE2_Prova2.Domain/1.0.0": {
+        "runtime": {
+          "CBTSWE2_Prova2.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CBTSWE2_Prova2.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
